@@ -1,0 +1,8 @@
+{
+  "name": "IndoSub CloudStream",
+  "description": "Koleksi ekstensi CloudStream 3 untuk film, series, dan anime Subtitle Indonesia",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/streamcraftlabs/indosub-cloudstream-plugin/builds/plugins.json"
+  ]
+}
