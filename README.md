@@ -31,7 +31,7 @@ Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Trakteer** 
 
 **Cara 1 — 1-Click Install (untuk HP Android & Tablet):**
 
-[![Install di CloudStream](https://img.shields.io/badge/1--Click%20Install-CloudStream-2563EB?style=for-the-badge)](https://cs.repo/raw.githubusercontent.com/streamcraftlabs/indosub-cloudstream-plugin/builds/repo.json)
+[![Install di CloudStream](https://img.shields.io/badge/1--Click%20Install-CloudStream-2563EB?style=for-the-badge)](https://streamcraftlabs.github.io/indosub-cloudstream-plugin/)
 
 **Cara 2 — Install Manual (Android TV & HP):**
 
