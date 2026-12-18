@@ -1,11 +1,11 @@
 # IndoSub CloudStream
 
-![CloudStream 3](https://img.shields.io/badge/CloudStream-3-3B82F6?style=for-the-badge)
+![CloudStream](https://img.shields.io/badge/CloudStream-3-3B82F6?style=for-the-badge)
 ![Shortcode](https://img.shields.io/badge/Shortcode-subindocs-10B981?style=for-the-badge)
 ![Bahasa](https://img.shields.io/badge/Subtitle-Indonesia-EF4444?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/indosub-cloudstream-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/indosub-cloudstream-plugin/stargazers)
 
-Koleksi ekstensi **CloudStream 3** gratis dan *open-source* untuk menonton film, serial TV, drama Asia, dan anime **Subtitle Indonesia** di HP Android maupun Android TV.
+Koleksi ekstensi **CloudStream** gratis dan *open-source* untuk menonton film, serial TV, drama Asia, dan anime **Subtitle Indonesia** di HP Android maupun Android TV.
 
 ---
 
@@ -35,7 +35,7 @@ Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Trakteer** 
 
 **Cara 2 — Install Manual (Android TV & HP):**
 
-1. Buka aplikasi **CloudStream 3** di Android (HP, Tablet, atau Android TV).
+1. Buka aplikasi **CloudStream** di Android (HP, Tablet, atau Android TV).
 2. Masuk ke **Settings** → **Extensions** → **Add repository**.
 3. Masukkan **Shortcode** berikut:
 
