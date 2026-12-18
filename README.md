@@ -1,6 +1,6 @@
 # IndoSub CloudStream
 
-![CloudStream](https://img.shields.io/badge/CloudStream-3-3B82F6?style=for-the-badge)
+![CloudStream](https://img.shields.io/badge/CloudStream-Extension-3B82F6?style=for-the-badge)
 ![Shortcode](https://img.shields.io/badge/Shortcode-subindocs-10B981?style=for-the-badge)
 ![Bahasa](https://img.shields.io/badge/Subtitle-Indonesia-EF4444?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/indosub-cloudstream-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/indosub-cloudstream-plugin/stargazers)
@@ -75,7 +75,7 @@ https://raw.githubusercontent.com/streamcraftlabs/indosub-cloudstream-plugin/bui
 
 ## Fitur Utama
 
-- **Gratis & Tanpa Server Tambahan:** Berjalan langsung di perangkat Android melalui CloudStream 3.
+- **Gratis & Tanpa Server Tambahan:** Berjalan langsung di perangkat Android melalui CloudStream.
 - **Kualitas Jernih & Rapi:** Memprioritaskan resolusi **1080p** dan **720p** tanpa link atau resolusi ganda.
 - **Dukungan Softsub & Hardsub Indonesia:** Mengambil subtitle bawaan dari masing-masing penyedia secara otomatis.
 - **Auto-Update GitHub Actions:** Setiap perbaikan domain/mirror dibuild otomatis tanpa perlu install ulang manual.
@@ -93,7 +93,7 @@ https://raw.githubusercontent.com/streamcraftlabs/indosub-cloudstream-plugin/bui
 ## Proyek Lainnya
 
 - **[IndoSub Nuvio Plugin](https://github.com/streamcraftlabs/indosub-nuvio-plugin)** — Koleksi 13 provider Subtitle Indonesia untuk **Nuvio** & **Stremio**.
-- **[Global TMDB CloudStream (`tmdbhub`)](https://github.com/streamcraftlabs/cloudstream-plugin)** — Ekstensi global TMDB up to **4K** (Film, Series, Drama Asia & Anime) untuk CloudStream 3.
+- **[Global TMDB CloudStream (`tmdbhub`)](https://github.com/streamcraftlabs/cloudstream-plugin)** — Ekstensi global TMDB up to **4K** (Film, Series, Drama Asia & Anime) untuk CloudStream.
 
 ---
 
