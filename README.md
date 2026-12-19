@@ -13,15 +13,7 @@ Koleksi ekstensi **CloudStream** gratis dan *open-source* untuk menonton film, s
 
 Jika ekstensi ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri **⭐ Star** pada repository GitHub ini agar lebih mudah ditemukan pengguna lain.
 
-Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **QRIS** atau **Crypto (USDT)**:
-
-### QRIS (GoPay / DANA / OVO / ShopeePay / Mobile Banking)
-
-<img src="assets/qris-craftlab.png" alt="QRIS CRAFTLAB DIGITAL" width="240">
-
-**Merchant:** `CRAFTLAB DIGITAL` · **NMID:** `ID1026668442092`
-
-### Alternatif Donasi Crypto (USDT)
+Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Crypto (USDT)**:
 
 | Jaringan | Aset | Alamat Wallet | QR Code |
 |---|---|---|---|
