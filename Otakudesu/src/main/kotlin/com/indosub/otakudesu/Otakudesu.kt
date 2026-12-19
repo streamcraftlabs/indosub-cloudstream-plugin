@@ -1,6 +1,8 @@
 package com.indosub.otakudesu
 
+import android.content.Context
 import android.util.Base64
+import com.indosub.common.DonationDialog
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
@@ -14,7 +16,7 @@ import org.jsoup.Jsoup
 import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
-class Otakudesu : MainAPI() {
+class Otakudesu(private val appContext: Context) : MainAPI() {
     companion object {
         private val MIRROR_HOSTS = listOf("https://otakudesu.show", "https://otakudesu.blog")
         private const val HOST_CHECK_MS = 15 * 60 * 1000L
@@ -63,6 +65,7 @@ class Otakudesu : MainAPI() {
     )
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+        DonationDialog.maybeShow(appContext)
         ensureMainUrl()
         val base = request.data.replace("https://otakudesu.show", mainUrl).trimEnd('/')
         val url = if (page <= 1) "$base/" else "$base/page/$page/"
@@ -102,6 +105,7 @@ class Otakudesu : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse {
+        DonationDialog.maybeShow(appContext)
         ensureMainUrl()
         val doc = app.get(url, headers = headers).document
         val title = doc.selectFirst("div.jdlrx h1, div.infozingle p span")

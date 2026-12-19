@@ -1,6 +1,8 @@
 package com.indosub.blurayufr
 
+import android.content.Context
 import android.util.Base64
+import com.indosub.common.DonationDialog
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
@@ -12,7 +14,7 @@ import org.json.JSONObject
 import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
-class BlurayUFR : MainAPI() {
+class BlurayUFR(private val appContext: Context) : MainAPI() {
     override var mainUrl = "https://blurayufr.site"
     override var name = "BlurayUFR"
     override val hasMainPage = true
@@ -34,6 +36,7 @@ class BlurayUFR : MainAPI() {
     )
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+        DonationDialog.maybeShow(appContext)
         val base = request.data.trimEnd('/')
         val url = if (page <= 1) "$base/" else "$base/page/$page/"
         val doc = app.get(url, headers = headers).document
@@ -94,6 +97,7 @@ class BlurayUFR : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse {
+        DonationDialog.maybeShow(appContext)
         val doc = app.get(url, headers = headers).document
         val rawTitle = doc.selectFirst("h1.entry-title")?.text()?.trim().orEmpty()
         val title = cleanTitle(rawTitle).ifBlank { "Untitled" }

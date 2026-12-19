@@ -1,5 +1,7 @@
 package com.indosub.lk21
 
+import android.content.Context
+import com.indosub.common.DonationDialog
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
@@ -12,7 +14,7 @@ import org.jsoup.nodes.Element
 import java.net.URI
 import java.net.URLEncoder
 
-class LK21 : MainAPI() {
+class LK21(private val appContext: Context) : MainAPI() {
     companion object {
         private val MOVIE_MIRRORS = listOf("https://tv13.lk21official.cc", "https://tv12.lk21official.cc")
         private val SERIES_MIRRORS = listOf("https://tv1.nontondrama.vip", "https://tv.nontondrama.vip", "https://tv9.nontondrama.my")
@@ -74,6 +76,7 @@ class LK21 : MainAPI() {
     )
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+        DonationDialog.maybeShow(appContext)
         ensureOrigins()
         val isSeriesFeed = request.data.startsWith(DEFAULT_SERIES_URL)
         val activeBase = if (isSeriesFeed) seriesUrl else mainUrl
@@ -192,6 +195,7 @@ class LK21 : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse {
+        DonationDialog.maybeShow(appContext)
         ensureOrigins()
         val isSeriesUrl = url.contains("nontondrama")
         val origin = if (isSeriesUrl) seriesUrl else mainUrl

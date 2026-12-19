@@ -7,6 +7,6 @@ import com.lagradost.cloudstream3.plugins.Plugin
 @CloudstreamPlugin
 class LK21Plugin : Plugin() {
     override fun load(context: Context) {
-        registerMainAPI(LK21())
+        registerMainAPI(LK21(context.applicationContext))
     }
 }

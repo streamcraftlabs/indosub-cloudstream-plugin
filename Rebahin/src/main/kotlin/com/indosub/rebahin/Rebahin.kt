@@ -2,6 +2,7 @@ package com.indosub.rebahin
 
 import android.content.Context
 import android.util.Base64
+import com.indosub.common.DonationDialog
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
@@ -59,6 +60,7 @@ class Rebahin(private val appContext: Context) : MainAPI() {
     )
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+        DonationDialog.maybeShow(appContext)
         refreshMainUrl()
         val reqUrl = request.data.replace(DEFAULT_MAIN_URL, mainUrl).trimEnd('/')
         val url = if (page <= 1) "$reqUrl/" else "$reqUrl/page/$page/"
@@ -121,6 +123,7 @@ class Rebahin(private val appContext: Context) : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse {
+        DonationDialog.maybeShow(appContext)
         refreshMainUrl()
         val doc = app.get(url, headers = headers).document
         val rawTitle = doc.selectFirst("h1.entry-title")?.text()?.trim().orEmpty()

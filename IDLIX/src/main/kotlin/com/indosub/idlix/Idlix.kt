@@ -1,6 +1,7 @@
 package com.indosub.idlix
 
 import android.content.Context
+import com.indosub.common.DonationDialog
 import com.lagradost.cloudstream3.*
 import com.lagradost.cloudstream3.network.CloudflareKiller
 import com.lagradost.cloudstream3.utils.ExtractorLink
@@ -259,6 +260,7 @@ class Idlix(private val appContext: Context) : MainAPI() {
     )
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+        DonationDialog.maybeShow(appContext)
         ensureMainUrl()
         val basePath = request.data.replace(DEFAULT_MAIN_URL, mainUrl)
         val sep = if (basePath.contains("?")) "&" else "?"
@@ -342,6 +344,7 @@ class Idlix(private val appContext: Context) : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse {
+        DonationDialog.maybeShow(appContext)
         ensureMainUrl()
         val isSeries = url.contains("/series/")
         val slug = if (isSeries) {
