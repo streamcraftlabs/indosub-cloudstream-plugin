@@ -88,7 +88,6 @@ https://raw.githubusercontent.com/streamcraftlabs/indosub-cloudstream-plugin/bui
 
 ## Proyek Lainnya
 
-- **[IndoSub Nuvio Plugin](https://github.com/streamcraftlabs/indosub-nuvio-plugin)** — Koleksi 13 provider Subtitle Indonesia untuk **Nuvio** & **Stremio**.
 - **[Global TMDB CloudStream (`tmdbhub`)](https://github.com/streamcraftlabs/cloudstream-plugin)** — Ekstensi global TMDB up to **4K** (Film, Series, Drama Asia & Anime) untuk CloudStream.
 
 ---
