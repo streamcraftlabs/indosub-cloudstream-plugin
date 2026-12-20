@@ -13,11 +13,11 @@ Koleksi ekstensi **CloudStream** gratis untuk menonton film, serial TV, drama As
 
 Jika ekstensi ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri **⭐ Star** pada repository GitHub ini agar lebih mudah ditemukan pengguna lain.
 
-Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Crypto (USDT)**:
+Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Crypto (BTC / USDT)**:
 
 | Jaringan | Aset | Alamat Wallet | QR Code |
 |---|---|---|---|
-| **X Layer** | `USDT` | `XKO4F561Df3F9b5AB98d46922e2e47AFe90a664ABd5` | <img src="assets/usdt-xlayer-qr.png" alt="USDT X Layer QR Code" width="140"> |
+| **Bitcoin** | `BTC` | `bc1qaqhrw25adnwet56jpm6y8z24vktptp6e4grph8k629lcxpg6m89qsv8eqh` | <img src="assets/btc-qr.png" alt="Bitcoin (BTC) QR Code" width="140"> |
 | **Ethereum (ERC-20) / Arbitrum** | `USDT` | `0x4f561df3f9b5ab98d46922e2e47afe90a664abd5` | <img src="assets/usdt-erc20-qr.png" alt="USDT Ethereum / Arbitrum QR Code" width="140"> |
 | **Solana** | `USDT` | `6zXi9TSJGii6wpZTpbJUnm7SEHeTq6arS5MJ2LDkxxJP` | <img src="assets/usdt-solana-qr.png" alt="USDT Solana QR Code" width="140"> |
 
