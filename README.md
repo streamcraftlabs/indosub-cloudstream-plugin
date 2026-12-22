@@ -7,6 +7,8 @@
 
 Koleksi ekstensi **CloudStream** gratis untuk menonton film, serial TV, drama Asia, dan anime **Subtitle Indonesia** di HP Android maupun Android TV.
 
+> **Repositori CloudStream Lainnya:** **[TMDBIndo](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin)** (`tmdbindo` — Katalog TMDB gabungan Sub Indo) · **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Katalog Global, Asia & Anime hingga 4K Multi-Sub) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Katalog Keluarga & Anak `G/PG/PG-13`)
+
 ---
 
 ## Dukung Proyek Ini
