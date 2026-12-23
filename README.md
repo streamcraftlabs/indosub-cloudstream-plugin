@@ -15,7 +15,13 @@ Koleksi ekstensi **CloudStream** gratis untuk menonton film, serial TV, drama As
 
 Jika ekstensi ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon beri **⭐ Star** pada repository GitHub ini agar lebih mudah ditemukan pengguna lain.
 
-Anda juga dapat mendukung pengembangan dan pemeliharaannya melalui **Crypto (BTC / USDT)**:
+### Kartu / E-Wallet / Google Pay / PayPal (Instan)
+
+[![Dukung via SociaBuzz](https://img.shields.io/badge/Dukung-Kartu%20%2F%20E--Wallet%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/tribe)
+
+Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPal** *(tanpa perlu bikin akun)*: **[sociabuzz.com/craftlabdigital/tribe](https://sociabuzz.com/craftlabdigital/tribe)**
+
+### Crypto (BTC / USDT)
 
 | Jaringan | Aset | Alamat Wallet | QR Code |
 |---|---|---|---|
