@@ -18,9 +18,9 @@ Jika ekstensi ini bermanfaat dan membantu Anda menonton dengan nyaman, mohon ber
 
 ### Kartu / E-Wallet / Google Pay / PayPal (Instan)
 
-[![Dukung via SociaBuzz](https://img.shields.io/badge/Dukung-Kartu%20%2F%20E--Wallet%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/tribe)
+[![Dukung via SociaBuzz](https://img.shields.io/badge/Dukung-Kartu%20%2F%20E--Wallet%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/support)
 
-Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPal** *(tanpa perlu bikin akun)*: **[sociabuzz.com/craftlabdigital/tribe](https://sociabuzz.com/craftlabdigital/tribe)**
+Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPal** *(tanpa perlu bikin akun)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
 
 ### Crypto (BTC / USDT)
 
