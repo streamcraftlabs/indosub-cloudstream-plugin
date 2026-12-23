@@ -27,7 +27,6 @@ Dukung secara instan melalui **E-Wallet / Kartu / Google Pay / Apple Pay / PayPa
 |---|---|---|---|
 | **Bitcoin** | `BTC` | `bc1qjyghmxasr0rv9yxq9js5wntwv7gxu25dvkagxa` | <img src="assets/btc-qr.png" alt="Bitcoin (BTC) QR Code" width="140"> |
 | **Ethereum (ERC-20) / Arbitrum** | `USDT` | `0x70a2799432e460f9ca67b069184af475686a7a28` | <img src="assets/usdt-erc20-qr.png" alt="USDT Ethereum / Arbitrum QR Code" width="140"> |
-| **Solana** | `USDT` | `HfRDYtX3VFFBDc2pp4YPX3Pfpd1HeCyisJ2nLe4J6S4P` | <img src="assets/usdt-solana-qr.png" alt="USDT Solana QR Code" width="140"> |
 
 ---
 
