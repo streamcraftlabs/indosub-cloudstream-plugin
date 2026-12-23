@@ -4,6 +4,7 @@
 ![Shortcode](https://img.shields.io/badge/Shortcode-subindocs-10B981?style=for-the-badge)
 ![Bahasa](https://img.shields.io/badge/Subtitle-Indonesia-EF4444?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/indosub-cloudstream-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/indosub-cloudstream-plugin/stargazers)
+[![Lapor Bug & Request](https://img.shields.io/badge/Lapor%20Bug%20%26-Request-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/indosub-cloudstream-plugin/issues/new/choose)
 
 Koleksi ekstensi **CloudStream** gratis untuk menonton film, serial TV, drama Asia, dan anime **Subtitle Indonesia** di HP Android maupun Android TV.
 

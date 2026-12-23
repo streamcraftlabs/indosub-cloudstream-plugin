@@ -1,0 +1,45 @@
+name: "Lapor Bug / Link Mati"
+description: "Laporkan judul bermasalah, stream error, subtitle tidak muncul, atau bug plugin"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: device
+    attributes:
+      label: "Perangkat"
+      options:
+        - "HP / Tablet Android"
+        - "Android TV / Google TV / STB"
+        - "Desktop / Lainnya"
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: "Versi Plugin (opsional)"
+      placeholder: "Contoh: IDLIX v13"
+  - type: input
+    id: title_affected
+    attributes:
+      label: "Judul Film / Serial & Episode (opsional)"
+      placeholder: "Contoh: Nama film atau episode yang bermasalah"
+  - type: dropdown
+    id: source
+    attributes:
+      label: "Ekstensi yang Bermasalah (opsional)"
+      options:
+        - "Semua / Tidak yakin"
+        - "BlurayUFR"
+        - "IDLIX"
+        - "LK21"
+        - "Rebahin"
+        - "Otakudesu"
+        - "Supporter / Popup"
+  - type: textarea
+    id: details
+    attributes:
+      label: "Detail Masalah"
+      description: "Jelaskan pesan error, masalah subtitle, atau langkah untuk memunculkan bug."
+      placeholder: "Contoh: Link tidak terbuka / error 2004 / subtitle tidak muncul..."
+    validations:
+      required: true
