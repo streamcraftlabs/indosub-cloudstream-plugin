@@ -8,6 +8,17 @@
 
 Koleksi ekstensi **CloudStream** gratis untuk menonton film, serial TV, drama Asia, dan anime **Subtitle Indonesia** di HP Android maupun Android TV.
 
+> [!TIP]
+> **✨ Versi Lebih Lengkap Sudah Hadir: [TMDBIndo](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin)!**
+>
+> Kenapa masih pakai 5 plugin terpisah kalau **1 plugin bisa semua**? Di **TMDBIndo**, cukup cari 1 kali dan semua link Sub Indo dari **IDLIX + BlurayUFR + LK21 + Rebahin + Otakudesu** langsung keluar barengan!
+>
+> ✅ **1 Plugin = Semua Sumber Sub Indo** *(tidak perlu pindah-pindah plugin lagi).*
+>
+> Cukup tambah shortcode **`tmdbindo`** atau klik tombol di bawah untuk langsung pasang:
+>
+> [![Install TMDBIndo 1-Click](https://img.shields.io/badge/🚀%20Install%20TMDBIndo-1--Click-059669?style=for-the-badge)](https://streamcraftlabs.github.io/cloudstream-tmdbindo-plugin/)
+
 > **Repositori CloudStream Lainnya:** **[TMDBIndo](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin)** (`tmdbindo` — Katalog TMDB gabungan Sub Indo) · **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Katalog Global, Asia & Anime hingga 4K Multi-Sub) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Katalog Keluarga & Anak `G/PG/PG-13`)
 
 ---
