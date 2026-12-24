@@ -1,0 +1,103 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=blurayufr.site&sz=%size%",
+    "fileHash": "sha256-f4b07b7881f561325a5f1ad359f79100bfc46df61fa127326f731291c63984c7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin",
+    "fileSize": 88097,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "BlurayUFR",
+    "url": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin/releases/download/BlurayUFR-v18/BlurayUFR.cs3",
+    "name": "BlurayUFR"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z4.idlixku.com&sz=%size%",
+    "fileHash": "sha256-83aa067c03116646d1ffde40d9e0b7e50369d3085149abf2ce769ae9230eb3de",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin",
+    "fileSize": 123717,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 20,
+    "internalName": "IDLIX",
+    "url": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin/releases/download/IDLIX-v20/IDLIX.cs3",
+    "name": "IDLIX"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv13.lk21official.cc&sz=%size%",
+    "fileHash": "sha256-c306785df336c647b66d55ed84d2203906ef0b2fa0e77cb4fc5a91bbe3f183f9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin",
+    "fileSize": 87651,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 17,
+    "internalName": "LK21",
+    "url": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin/releases/download/LK21-v17/LK21.cs3",
+    "name": "LK21"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=otakudesu.show&sz=%size%",
+    "fileHash": "sha256-3e53d5f924392728b38cd6e0c9e31349877f8bbd308c101075094d920592de81",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin",
+    "fileSize": 92318,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 19,
+    "internalName": "Otakudesu",
+    "url": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin/releases/download/Otakudesu-v19/Otakudesu.cs3",
+    "name": "Otakudesu"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rebahin.com&sz=%size%",
+    "fileHash": "sha256-2096d55c26556c36fe0b5bdebc0a8c2aecaf4de3ceb142ca144bf15eaae42494",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin",
+    "fileSize": 98006,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 19,
+    "internalName": "Rebahin",
+    "url": "https://github.com/streamcraftlabs/indosub-cloudstream-plugin/releases/download/Rebahin-v19/Rebahin.cs3",
+    "name": "Rebahin"
+  }
+]
