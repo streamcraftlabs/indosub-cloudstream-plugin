@@ -11,7 +11,7 @@ Koleksi ekstensi **CloudStream** gratis untuk menonton film, serial TV, drama As
 > [!TIP]
 > **✨ Versi Lebih Lengkap Sudah Hadir: [TMDBIndo](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin)!**
 >
-> Kenapa masih pakai 5 plugin terpisah kalau **1 plugin bisa semua**? Di **TMDBIndo**, cukup cari 1 kali dan semua link Sub Indo dari **IDLIX + BlurayUFR + LK21 + Rebahin + Otakudesu** langsung keluar barengan!
+> Kenapa masih pakai 4 plugin terpisah kalau **1 plugin bisa semua**? Di **TMDBIndo**, cukup cari 1 kali dan semua link Sub Indo dari **IDLIX + BlurayUFR + LK21 + PusatFilm21 + Otakudesu** langsung keluar barengan!
 >
 > ✅ **1 Plugin = Semua Sumber Sub Indo** *(tidak perlu pindah-pindah plugin lagi).*
 >
@@ -78,7 +78,6 @@ https://raw.githubusercontent.com/streamcraftlabs/indosub-cloudstream-plugin/bui
 | **BlurayUFR** | Movie, TV Series | Indonesia |
 | **IDLIX** | Movie, TV Series | Indonesia |
 | **LK21** | Movie, TV Series | Indonesia |
-| **Rebahin** | Movie, TV Series | Indonesia |
 
 ### Anime
 
